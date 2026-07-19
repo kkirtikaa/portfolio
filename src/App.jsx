@@ -8,12 +8,12 @@ import Testimonials from "./Sections/Testimonials";
 import Contact from "./Sections/Contact"; 
 import Footer from "./Sections/Footer";
 import "./index.css";
-import ParticlesBackground from "./Components/ParticlesBackground";
+{/*import ParticlesBackground from "./Components/ParticlesBackground";*/}
 import CustomCursor from "./Components/CustomCursor";
 export default function App() {
   return(
     <div className="relative gradient text-white">
-    <ParticlesBackground/>
+    {/*<ParticlesBackground/>*/}
     <CustomCursor/>
 
       <Navbar/>
