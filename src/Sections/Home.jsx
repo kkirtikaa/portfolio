@@ -1,13 +1,16 @@
 import { useState, useMemo, useEffect } from "react";
 import ParticlesBackground from "../Components/ParticlesBackground";
 import { motion } from "framer-motion";
-import {FaGithub , FaLinkedin} from "react-icons/fa6";
+import {FaGithub , FaLinkedin, FaXTwitter } from "react-icons/fa6";
 import avator from "../assets/avator.png"
+
 
 
 const socials = [
   {Icon : FaLinkedin , label : "Linkedin" , href : "https://www.linkedin.com/in/kirtikasharma1105"},
   {Icon : FaGithub , label : "Github", href : "https://github.com/kkirtikaa"},
+  {Icon :FaXTwitter , label : "X" , href : "https://x.com/KritikaSha60179"},
+  
 ]
 const glowVariants = {
   initial : {scale: 1 , y:0 , filter: "drop-shadow( 0 0 0 rgba(0,0,0,0))"},

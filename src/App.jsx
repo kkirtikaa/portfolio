@@ -6,7 +6,7 @@ import About from "./Sections/About";
 import Skills from "./Sections/Skills";
 import Projects from "./Sections/Projects";
 import Experience from "./Sections/Experience";
-import Testimonials from "./Sections/Testimonials";
+//import Testimonials from "./Sections/Testimonials";
 import Contact from "./Sections/Contact";
 import Footer from "./Sections/Footer";
 import React from "react";
@@ -35,7 +35,7 @@ export default function App() {
           <Skills />
           <Projects />
           <Experience />
-          <Testimonials />
+          {/* <Testimonials /> */}
           <Contact />
           <Footer />
         </div>
