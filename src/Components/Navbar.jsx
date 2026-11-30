@@ -41,7 +41,9 @@ export default function Navbar() {
       }
 
       const currentScrollY = window.scrollY;
-
+      if(currentScrollY >lastScrollY.current){
+        setVisible(false);
+      }
       setVisible(true);
 
       if (timerId.current) {
@@ -55,7 +57,7 @@ export default function Navbar() {
       lastScrollY.current = currentScrollY;
     };
 
-    window.addEventListener("scroll", handleScroll);
+    window.addEventListener("scroll", handleScroll, { passive: true });
 
     return () => {
       window.removeEventListener("scroll", handleScroll);
@@ -75,7 +77,7 @@ export default function Navbar() {
       >
         <div className="flex items-center space-x-2">
           <img src = {Logo} alt = "logo" className="w-8 h-8"/>
-          <div className="text-2xl font-bold text-white hidden sm:block">
+          <div className="text-4xl font-bold text-white hidden sm:block">
             Kirtika Sharma
           </div>
         </div>
@@ -83,17 +85,17 @@ export default function Navbar() {
         <div className="block lg:absolute lg:left-1/2 lg:transform lg:-translate-x-1/2">
           <button
             onClick={() => setMenuOpen(true)}
-            className="text-white text-3xl focus:outline-none"
+            className="text-white text-4xl focus:outline-none"
             aria-label="Open Menu"
           >
             <FiMenu />
           </button>
         </div>
 
-        <div className="hidden lg:block">
+        <div className="lg:block">
           <a
             href="#contact"
-            className="bg-gradient-to-r from-pink-500 to-blue-500 text-white px-5 py-2 rounded-full font-medium shadow-lg hover:opacity-90 transition-opacity duration-300"
+            className="bg-gradient-to-r from-pink-500 to-blue-500 text-white px-6 py-3 rounded-full font-medium shadow-lg hover:opacity-90 transition-opacity duration-300"
           >
             Reach Out
           </a>

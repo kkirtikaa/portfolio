@@ -15,13 +15,13 @@ const experience = [
     description:
       "Developed and enhanced a web-based expense management application using React.js and Node.js, focusing on employee expense tracking, bill management, and frontend functionality.",
   },
-  {
-    role: "B.Tech Student",
-    company: "ABES Institute of Technology",
-    duration: "2023 - 2027",
-    description:
-      "Currently pursuing a B.Tech in Computer Science and Engineering with a specialization in Artificial Intelligence.",
-  },
+  // {
+  //   role: "B.Tech Student",
+  //   company: "ABES Institute of Technology",
+  //   duration: "2023 - 2027",
+  //   description:
+  //     "Currently pursuing a B.Tech in Computer Science and Engineering with a specialization in Artificial Intelligence.",
+  // },
 ];
 
 function ExperienceItem({
@@ -103,13 +103,13 @@ function ExperienceItem({
   return (
     <div className="relative flex items-start">
 
-      {/* Timeline Dot */}
+  
       <motion.div
         className="absolute -left-[46px] top-4 z-20 w-7 h-7 rounded-full bg-white shadow-[0_0_0_8px_rgba(255,255,255,0.1)]"
         style={{ scale, opacity }}
       />
 
-      {/* Mobile Card */}
+   
       <motion.article
         className="w-full min-h-[190px] p-6 bg-gray-900/90 backdrop-blur border border-gray-700/70 rounded-xl shadow-lg"
         style={{ opacity, x }}
@@ -217,11 +217,10 @@ export default function Experience() {
           </div>
         )}
 
-        {/* MOBILE TIMELINE */}
         {isMobile && (
           <div className="relative w-full max-w-md">
 
-            {/* Vertical Line */}
+       
             <div className="absolute top-0 left-0 w-[6px] h-full bg-white/15 rounded-full">
 
               <motion.div
@@ -231,7 +230,6 @@ export default function Experience() {
 
             </div>
 
-            {/* Experience Items */}
             <div className="relative flex flex-col gap-12 ml-12 pb-20">
 
               {experience.map((exp, idx) => (

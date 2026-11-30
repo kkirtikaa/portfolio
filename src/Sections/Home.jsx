@@ -2,7 +2,8 @@ import { useState, useMemo, useEffect } from "react";
 import ParticlesBackground from "../Components/ParticlesBackground";
 import { motion } from "framer-motion";
 import {FaGithub , FaLinkedin, FaXTwitter } from "react-icons/fa6";
-import avator from "../assets/avator.png"
+import purple_character_transparent from "../assets/purple_character_transparent.png";
+
 
 
 
@@ -60,7 +61,7 @@ export default function Home() {
   return (
     <section
       id="home"
-      className="w-full h-screen relative bg-black overflow-hidden"
+      className="w-full h-screen relative bg-black "
     >
       <ParticlesBackground />
 
@@ -94,7 +95,7 @@ export default function Home() {
         ></div>
       </div>
       <div className="relative z-10 h-full w-full max-w-7xl mx-auto px-4 grid grid-cols-1 lg:grid-cols-2">
-        <div className="flex flex-col justify-center h-full text-center lg:text-left relative">
+        <div className="flex flex-col justify-center h-full text-center lg:text-left relative pt-8">
           <div className="w-full lg:pr-24 mx-auto max-w-[48rem]">
             <motion.div
               className="mb-3 text-xl sm:text-2xl md:text-3xl lg:text-4xl font-semibold text-white tracking-wide min-h-[1.6em]"
@@ -131,11 +132,11 @@ export default function Home() {
               I'm a Computer Science student passionate about building modern,
               responsive and user-friendly web applications.
             </motion.p>
-            <motion.div className="mt-10 flex flex-wrap item-center justify-center lg:justify-start gap-6"
+            <motion.div className="mt-10 flex flex-wrap items-center justify-center lg:justify-start gap-6"
             initial={{ opacity: 0}}
             animate={{ opacity: 1}}
             transition={{ delay: 0.8, duration: 0.8 }}>
-              <a href=""
+              <a href="#projects"
               className="px-6 py-3 rounded-full font-medium text-lg text-white
               bg-gradient-to-r from-[#8b6f8f] via-[#86428f] to-[#38013d]
               shadow-lg hover:scale-105 transition-all">View My Work</a>
@@ -149,7 +150,6 @@ export default function Home() {
               href = {href}
               key={label}
               target= "_blank"
-              rel = "noneferrer"
               aria-label={label}
               rel="noopener noreferrer"
               variants={glowVariants}
@@ -162,16 +162,16 @@ export default function Home() {
             </div>
           </div>
         </div>
-        <div className="relative hidden lg:block">
-          <div className="absolute top-1/2 -translate-y-1/2 pointer-events-none"
+      <div className="relative lg:flex items-center justify-end h-full">
+          <div className="relative object-contain select-none pointer-events-none"
           style={{
-            right:"10px" ,width : "mix(22FaVenusMars,410px)" , height: "min(40vw , 760px)" , borderRadius:"50%",
-            filter : "blur(38px)",opacity:0.32,
-            background  : "conic-gradient(from 0deg , #1cd8d2 , #00bf8f , #303b63,1cd8d2"}}/>
+            right:"10px" ,width:"min(22vw, 410px)" , height:"min(40vw , 760px)" , borderRadius:"50%",
+            filter:"blur(38px)",opacity:0.32,
+            background:"conic-gradient(from 0deg , #1cd8d2 , #00bf8f , #303b63,1cd8d2"}}/>
 
-        <motion.img src={avator} alt="kirtika sharma" className="absolute top-1/2 translate-y-1/2 object-contain select-none pointer-events-none"
+        <motion.img src={purple_character_transparent} alt="kirtika sharma" className="absolute top-1/2 -translate-y-1/2 object-contain select-none pointer-events-none"
         style={{
-          right : "-30px" , width : "min(45vw, 780px)",maxHeight : "90vh"
+          right: "0px", width : "min(45vw, 780px)",maxHeight : "90vh"
         }}
         initial = {{opacity:0, y :40 , scale:0.98}}
         animate={{opacity:1,y:0,scale:1}}
@@ -182,3 +182,4 @@ export default function Home() {
     </section>
   );
 }
+ 
